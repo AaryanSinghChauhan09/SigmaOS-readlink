@@ -1,0 +1,17 @@
+[component]
+name = "SigmaOS-readlink"
+tier = 2
+stability = "stable"
+language = "rust"
+license = "GPL-3.0-or-later"
+description = "readlink(1)-compatible symlink target printer"
+upstream = []
+
+[contract]
+provides = ["readlink"]
+depends_on = []
+
+[maturity]
+status = "Implemented"
+test_evidence = "cargo test"
+next_milestone = "Maintained"
