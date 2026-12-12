@@ -3,7 +3,6 @@
 
 use std::fs;
 use std::io;
-use std::path::Path;
 
 /// Read the symlink target at `path`.
 pub fn read_link(path: &str) -> io::Result<String> {
