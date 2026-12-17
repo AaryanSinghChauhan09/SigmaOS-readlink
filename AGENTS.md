@@ -23,3 +23,7 @@ cargo fmt --check
 ## Component notes
 
 - readlink(1)-compatible symlink target printer
+
+## Repository Skill
+
+- Read `.agents/skills/sigmaos-readlink-maintenance/SKILL.md` before changing code, tests, manifests, or documentation.
