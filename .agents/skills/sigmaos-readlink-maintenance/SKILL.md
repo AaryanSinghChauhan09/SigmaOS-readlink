@@ -1,6 +1,6 @@
 ---
 name: sigmaos-readlink-maintenance
-description: Maintain SigmaOS-readlink (system): readlink(1)-compatible symlink target printer
+description: "Maintain SigmaOS-readlink (system): readlink(1)-compatible symlink target printer"
 ---
 
 # SigmaOS-readlink Maintenance & Parity Skill
