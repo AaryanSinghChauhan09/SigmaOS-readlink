@@ -15,7 +15,7 @@
 
 ## Contract
 
-- Provides:  readlink
+- Provides:  `readlink`
 - Depends on:  
 - Interconnect hook: `tools-sigmaos.sh`
 
